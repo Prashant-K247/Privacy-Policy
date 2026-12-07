@@ -1,4 +1,3 @@
-# Privacy-Policy
 # TapOut – Privacy Policy
 
 **Last updated: December 7, 2026**
